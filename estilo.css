@@ -34,3 +34,4 @@ dialog{border:0;padding:0;background:var(--bg);color:var(--tx);margin:0 0 0 auto
 .ficha{display:flex;flex-direction:column}.ficha .livro{flex:1}.ficha select{font:14px var(--ui);color:var(--su);background:transparent;border:1px solid var(--li);border-radius:8px;min-height:40px;margin:0 8px 8px 106px;padding:0 8px;width:auto;align-self:flex-start}.abas.est{margin:22px 0 0}.abas.est button{min-height:48px}
 .ler img,#texto img,article img,main img{max-width:100%;height:auto;display:block;margin:14px auto 4px;border-radius:6px;background:#fff}
 #texto img{cursor:zoom-in}#texto img.zoom{position:fixed;inset:0;z-index:9999;width:100vw;height:100vh;max-width:none;margin:0;object-fit:contain;background:#fff;border-radius:0;cursor:zoom-out}
+#prog{font-size:12.5px;text-align:center;line-height:1.25;padding:4px 2px}
